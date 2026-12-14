@@ -1,0 +1,6 @@
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/Projeto-PLP-Team/Backend.git
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/Projeto-PLP-Team/Frontend.git
